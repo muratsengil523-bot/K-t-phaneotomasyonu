@@ -62,3 +62,23 @@ KutuphaneOtomasyonu/
         ├── App.config
         └── KutuphaneOtomasyonu.csproj
 ```
+
+## 🖼️ Uygulama Ekran Görüntüleri
+
+### Ana Ekran
+![Ana Ekran](docs/screenshots/ana-ekran.jpg)
+
+### Kategoriler
+![Ürünler](docs/screenshots/kategoriler.jpg)
+
+### Ödünc ve İade
+![Müşteriler](docs/screenshots/odunc-iade.jpg)
+
+### Raporlar
+![Kategoriler](docs/screenshots/raporlar.jpg)
+
+### Üyeler
+![Satışlar](docs/screenshots/üyeler.jpg)
+
+
+---
