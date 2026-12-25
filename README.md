@@ -82,3 +82,12 @@ KutuphaneOtomasyonu/
 
 
 ---
+
+## Test Dokümantasyonu
+
+Projenin test senaryolarına ve test süreçlerine aşağıdaki dosyadan ulaşabilirsiniz.
+
+[TESTLER.md - Test Dokümantasyonu](docs/TESTLER.md)
+
+
+---
